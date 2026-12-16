@@ -53,10 +53,3 @@ def test_add_student(client):
 
     assert response.status_code == 201
     assert response.json["name"] == "Rahul"
-
-
-
-
-─ .github/
-    └── workflows/
-        └── python-ci.yml
