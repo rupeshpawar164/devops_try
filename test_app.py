@@ -9,7 +9,7 @@
 
 
 import pytest
-from app import app, students
+from app import app
 
 
 @pytest.fixture
