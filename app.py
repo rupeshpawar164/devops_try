@@ -12,7 +12,7 @@ students = [
 # GET all students
 @app.route("/students", methods=["GET"])
 def get_students():
-    return jsonify(students), 200
+    return jsonify(students),200
 
 
 # GET student by ID
